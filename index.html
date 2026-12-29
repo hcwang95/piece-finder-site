@@ -12,8 +12,10 @@
   header p { margin: 0; color: #6e6e73; }
   li { margin-bottom: .4rem; }
   .store { display: inline-block; margin-top: .6rem; padding: .45rem 1rem; border-radius: 999px; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  .tip { display: inline-block; padding: .45rem 1rem; border-radius: 999px; background: #0f766e; color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  .tips { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; }
   footer { margin-top: 2.5rem; font-size: .9rem; color: #6e6e73; }
-  @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #111; } a { color: #6cb4ff; } header p, footer { color: #a1a1a6; } }
+  @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #111; } a { color: #6cb4ff; } a.tip, a.store { color: #fff; } header p, footer { color: #a1a1a6; } }
 </style>
 </head>
 <body>
@@ -46,6 +48,10 @@
 
 <h2>Privacy</h2>
 <p>Photos are processed on your iPhone and never uploaded. The app collects no data. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Support Piece Finder</h2>
+<p>Piece Finder is free, with no ads. If it helped you finish a puzzle, you can leave a tip. It's optional and doesn't unlock anything.</p>
+<p class="tips"><a class="tip" href="https://ko-fi.com/piecefinder" rel="noopener">Leave a tip on Ko-fi</a> <a href="https://apps.apple.com/app/id6844337360?action=write-review">Or rate the app</a></p>
 
 <footer>Piece Finder for iPhone · <a href="https://apps.apple.com/app/id6844337360">App Store</a></footer>
 </body>
